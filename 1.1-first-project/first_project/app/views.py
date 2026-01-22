@@ -20,6 +20,7 @@ def home_view(request):
     return render(request, template_name, context)
 
 
+
 def time_view(request):
     # обратите внимание – здесь HTML шаблона нет, 
     # возвращается просто текст
